@@ -1,0 +1,29 @@
+{
+    "id": "ladder_reaction_basic",
+    "duelType": "REACTION_TAP",
+    "title": "Reaction Speed",
+    "levels": [
+      {
+        "level": 1,
+        "durationSec": 10,
+        "params": {
+          "targets": 8
+        }
+      },
+      {
+        "level": 2,
+        "durationSec": 12,
+        "params": {
+          "targets": 12
+        }
+      },
+      {
+        "level": 3,
+        "durationSec": 15,
+        "params": {
+          "targets": 16
+        }
+      }
+    ]
+  }
+  

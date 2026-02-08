@@ -1,0 +1,28 @@
+{
+    "version": 1,
+    "updatedAt": "2026-02-09T00:00:00Z",
+  
+    "packs": [
+      {
+        "id": "ladder_logic_math_core",
+        "file": "packs/ladder_logic_math_core.json",
+        "locked": false,
+        "title": "Math Ladder",
+        "description": "Progressive math challenges from easy to hard"
+      },
+      {
+        "id": "ladder_logic_math_pack_2",
+        "file": "packs/ladder_logic_math_pack_2.json",
+        "locked": true,
+        "title": "Math Ladder Pro",
+        "description": "Harder math levels with divisions and powers"
+      }
+    ],
+  
+    "dailyFallback": "daily/sample.json",
+  
+    "daily": {
+      "2026-02-09": "daily/2026-02-09.json"
+    }
+  }
+  

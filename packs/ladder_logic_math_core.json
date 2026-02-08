@@ -1,0 +1,30 @@
+{
+    "id": "ladder_logic_math_core",
+    "duelType": "FAST_COMPARE",
+    "title": "Math Ladder",
+    "levels": [
+      {
+        "level": 1,
+        "durationSec": 20,
+        "params": {
+          "mathLevel": "L1",
+          "min": 1,
+          "max": 9,
+          "questions": 10,
+          "mistakePenaltyMs": 500
+        }
+      },
+      {
+        "level": 2,
+        "durationSec": 25,
+        "params": {
+          "mathLevel": "L2",
+          "min": 2,
+          "max": 12,
+          "questions": 12,
+          "mistakePenaltyMs": 600
+        }
+      }
+    ]
+  }
+  

@@ -1,0 +1,19 @@
+{
+    "id": "daily_2026_02_09",
+    "mode": "daily",
+    "duels": [
+      {
+        "id": "math",
+        "type": "FAST_COMPARE",
+        "durationSec": 20,
+        "params": {
+          "mathLevel": "L2",
+          "min": 2,
+          "max": 15,
+          "questions": 12,
+          "mistakePenaltyMs": 500
+        }
+      }
+    ]
+  }
+  

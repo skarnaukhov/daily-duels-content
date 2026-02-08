@@ -1,0 +1,39 @@
+{
+    "id": "daily_2026_02_08",
+    "mode": "daily",
+    "duels": [
+      {
+        "id": "math_easy",
+        "type": "FAST_COMPARE",
+        "durationSec": 15,
+        "params": {
+          "mathLevel": "L1",
+          "min": 1,
+          "max": 9,
+          "questions": 8,
+          "mistakePenaltyMs": 400
+        }
+      },
+      {
+        "id": "reaction",
+        "type": "REACTION_TAP",
+        "durationSec": 10,
+        "params": {
+          "targets": 10
+        }
+      },
+      {
+        "id": "math_mid",
+        "type": "FAST_COMPARE",
+        "durationSec": 20,
+        "params": {
+          "mathLevel": "L2",
+          "min": 2,
+          "max": 15,
+          "questions": 10,
+          "mistakePenaltyMs": 500
+        }
+      }
+    ]
+  }
+  

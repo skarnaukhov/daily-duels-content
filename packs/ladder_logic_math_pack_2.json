@@ -1,0 +1,53 @@
+{
+    "id": "ladder_logic_math_pack_2",
+    "duelType": "FAST_COMPARE",
+    "title": "Math Ladder Pro",
+    "levels": [
+      {
+        "level": 1,
+        "durationSec": 20,
+        "params": {
+          "mathLevel": "L2",
+          "min": 2,
+          "max": 12,
+          "questions": 10,
+          "mistakePenaltyMs": 500
+        }
+      },
+      {
+        "level": 2,
+        "durationSec": 25,
+        "params": {
+          "mathLevel": "L3",
+          "min": 2,
+          "max": 15,
+          "questions": 12,
+          "mistakePenaltyMs": 600
+        }
+      },
+      {
+        "level": 3,
+        "durationSec": 30,
+        "params": {
+          "mathLevel": "L3_DIV",
+          "min": 4,
+          "max": 36,
+          "questions": 12,
+          "mistakePenaltyMs": 700,
+          "divisors": [2, 3, 4, 6]
+        }
+      },
+      {
+        "level": 4,
+        "durationSec": 35,
+        "params": {
+          "mathLevel": "L4",
+          "min": 3,
+          "max": 20,
+          "questions": 14,
+          "mistakePenaltyMs": 800
+        }
+      }
+    ]
+  }
+  

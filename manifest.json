@@ -16,6 +16,13 @@
         "locked": true,
         "title": "Math Ladder Pro",
         "description": "Harder math levels with divisions and powers"
+      },
+      {
+        "id": "ladder_reaction_basic",
+        "file": "packs/ladder_reaction_basic.json",
+        "locked": false,
+        "title": "Reaction Speed",
+        "description": "Progressive reaction speed challenges from easy to hard"
       }
     ],
   
